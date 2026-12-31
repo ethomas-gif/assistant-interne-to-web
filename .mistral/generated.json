@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 4,
+  "generated": [
+    {
+      "path": "apps/api/pyproject.toml",
+      "base": "0ebb2819abbda47e6b2a276ce5e46d014ba23a32fbfd800b1bc2c1696132369a"
+    }
+  ]
+}
