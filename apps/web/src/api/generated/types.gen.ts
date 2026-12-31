@@ -5,6 +5,38 @@ export type ClientOptions = {
 };
 
 /**
+ * ChatRequest
+ */
+export type ChatRequest = {
+    /**
+     * Message
+     */
+    message: string;
+    /**
+     * Session Id
+     */
+    session_id?: string | null;
+};
+
+/**
+ * ChatResponse
+ */
+export type ChatResponse = {
+    /**
+     * Answer
+     */
+    answer: string;
+    /**
+     * Session Id
+     */
+    session_id: string;
+    /**
+     * Sources
+     */
+    sources: Array<string>;
+};
+
+/**
  * DependencyStatus
  */
 export type DependencyStatus = {
@@ -16,6 +48,16 @@ export type DependencyStatus = {
      * Reachable
      */
     reachable?: boolean | null;
+};
+
+/**
+ * HTTPValidationError
+ */
+export type HttpValidationError = {
+    /**
+     * Detail
+     */
+    detail?: Array<ValidationError>;
 };
 
 /**
@@ -37,6 +79,59 @@ export type HealthResponse = {
      */
     status: 'ok' | 'degraded';
 };
+
+/**
+ * ValidationError
+ */
+export type ValidationError = {
+    /**
+     * Context
+     */
+    ctx?: {
+        [key: string]: unknown;
+    };
+    /**
+     * Input
+     */
+    input?: unknown;
+    /**
+     * Location
+     */
+    loc: Array<string | number>;
+    /**
+     * Message
+     */
+    msg: string;
+    /**
+     * Error Type
+     */
+    type: string;
+};
+
+export type AskAssistantData = {
+    body: ChatRequest;
+    path?: never;
+    query?: never;
+    url: '/api/assistant/chat';
+};
+
+export type AskAssistantErrors = {
+    /**
+     * Validation Error
+     */
+    422: HttpValidationError;
+};
+
+export type AskAssistantError = AskAssistantErrors[keyof AskAssistantErrors];
+
+export type AskAssistantResponses = {
+    /**
+     * Successful Response
+     */
+    200: ChatResponse;
+};
+
+export type AskAssistantResponse = AskAssistantResponses[keyof AskAssistantResponses];
 
 export type HealthData = {
     body?: never;

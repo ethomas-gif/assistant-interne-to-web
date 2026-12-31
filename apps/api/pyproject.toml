@@ -20,6 +20,7 @@ dependencies = [
     # Mirrors the toolkit's `[fastapi]` extra: the CLI installs toolkits without extras.
     "pydantic>=2.14.1",
     "uvicorn[standard]>=0.54",
+    "mistralai-agents==1.2.1",
 ]
 
 [build-system]
