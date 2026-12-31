@@ -4,7 +4,8 @@
   "name": "github__ethomas-gif__assistant-interne-to-web",
   "deployment": {
     "organizationId": "f1d038a0-1bf3-4ba5-ac2e-066904b1ff09",
-    "workspaceId": "7eb00cd8-71d0-41f4-8db3-4bdee7fde34f"
+    "workspaceId": "7eb00cd8-71d0-41f4-8db3-4bdee7fde34f",
+    "appId": "01a2cca4-0dc1-7531-9736-8c162fb038d1"
   },
   "modules": [
     {
